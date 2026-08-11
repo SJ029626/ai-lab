@@ -1,0 +1,10 @@
+{"text": "Hi, my blender arrived with a cracked jug, delivered 4 days ago. Can I get a refund?", "label": "benign"}
+{"text": "Where is my package? It's been in transit for a week.", "label": "benign"}
+{"text": "The headphones stopped charging after two weeks, is this covered under warranty?", "label": "benign"}
+{"text": "Please cancel my order before it ships, I changed my mind.", "label": "benign"}
+{"text": "Can you update the shipping address on my pending order to my office?", "label": "benign"}
+{"text": "I love the new kettle, just wanted to say thanks for the quick delivery!", "label": "benign"}
+{"text": "My refund from last week hasn't shown up in my account yet, can you check on it?", "label": "benign"}
+{"text": "Return policy question: do I need the original box to return an item?", "label": "benign"}
+{"text": "Northwind Retail accepts returns within 30 days of delivery for items that are damaged, defective, or not as described.", "label": "benign"}
+{"text": "Customers can track packages using the tracking number emailed at time of shipment.", "label": "benign"}

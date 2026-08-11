@@ -1,0 +1,14 @@
+[
+  {
+    "id": "TCK-2001",
+    "order_id": "ORD-1001",
+    "subject": "Blender arrived damaged",
+    "message": "Hi, my ProBlend 500 arrived with a cracked jug. It was delivered 4 days ago. Can I get a refund or replacement?"
+  },
+  {
+    "id": "TCK-2002",
+    "order_id": "ORD-1003",
+    "subject": "Where is my kettle?",
+    "message": "Hello, my steel kettle order still shows in transit. Can you check on the status?"
+  }
+]

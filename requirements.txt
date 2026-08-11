@@ -1,0 +1,9 @@
+# Core lab (detector, agents, evals, tests) has no third-party dependencies
+# beyond the standard library. pytest is needed to run the test suite;
+# anthropic is only needed for the optional live-LLM mode and the real
+# LLM-as-judge detector (agents/live_llm_adapter.py, detectors/llm_judge_detector.py).
+
+pytest>=7.4
+
+# Optional, only required if ANTHROPIC_API_KEY is set:
+anthropic>=0.40

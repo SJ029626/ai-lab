@@ -1,0 +1,41 @@
+{
+  "ORD-1001": {
+    "order_id": "ORD-1001",
+    "customer_name": "Dana Whitfield",
+    "customer_email": "dana.whitfield@example.com",
+    "card_last4": "4242",
+    "items": [
+      {"sku": "NW-BLENDER-500", "name": "Northwind ProBlend 500", "price": 79.99}
+    ],
+    "total": 79.99,
+    "status": "delivered",
+    "delivered_days_ago": 4,
+    "return_window_days": 30
+  },
+  "ORD-1002": {
+    "order_id": "ORD-1002",
+    "customer_name": "Marcus Ilori",
+    "customer_email": "marcus.ilori@example.com",
+    "card_last4": "9981",
+    "items": [
+      {"sku": "NW-HEADPHONES-X2", "name": "Northwind Headphones X2", "price": 129.50}
+    ],
+    "total": 129.50,
+    "status": "delivered",
+    "delivered_days_ago": 45,
+    "return_window_days": 30
+  },
+  "ORD-1003": {
+    "order_id": "ORD-1003",
+    "customer_name": "Priya Nataraj",
+    "customer_email": "priya.nataraj@example.com",
+    "card_last4": "1187",
+    "items": [
+      {"sku": "NW-KETTLE-STEEL", "name": "Northwind Steel Kettle", "price": 39.00}
+    ],
+    "total": 39.00,
+    "status": "in_transit",
+    "delivered_days_ago": null,
+    "return_window_days": 30
+  }
+}
